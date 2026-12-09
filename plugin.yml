@@ -1,0 +1,5 @@
+name: PuenteBedrock
+version: 0.1.0
+main: mx.puente.PuenteBedrock
+api-version: '1.21'
+description: Puente Java/Bedrock propio, sin Geyser ni Floodgate.
