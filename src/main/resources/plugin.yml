@@ -1,11 +1,5 @@
-# Puerto UDP donde se conectan los jugadores de Bedrock (abrelo en tu firewall/hosting)
-puerto-bedrock: 19132
-
-# Texto en la lista de servidores de Bedrock (acepta colores con &)
-motd:
-  linea1: "&aMi Servidor"
-  linea2: "&eJava + Bedrock"
-
-# Version de tu Bedrock (26.62). El protocolo se detectara solo en la fase 2; deja 0 por ahora
-protocolo-bedrock: 0
-version-bedrock: "26.62"
+name: PuenteBedrock
+version: 0.2.0
+main: mx.puente.PuenteBedrock
+api-version: '1.21'
+description: Puente Java/Bedrock propio, sin Geyser ni Floodgate.
